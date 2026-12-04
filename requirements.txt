@@ -1,0 +1,6 @@
+scikit-fuzzy
+pandas
+matplotlib
+openpyxl
+streamlit
+packaging
